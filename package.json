@@ -274,7 +274,7 @@
     },
     "dependencies": {
         "ansi-colors": "^4.1.1",
-        "lodash": "^4.17.15",
+        "lodash": "^4.17.21",
         "postcss-critical-css": "^3.0.4",
         "vinyl": "^2.2.0"
     }
